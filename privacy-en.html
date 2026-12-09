@@ -2,7 +2,7 @@
 h1{font-size:1.6em}h2{font-size:1.2em;margin-top:2em}table{border-collapse:collapse;width:100%;margin:1em 0}td{border:1px solid #d5d9e0;padding:6px 10px;vertical-align:top}tr:first-child td{background:#f2f4f7;font-weight:600}
 a{color:#b5381f}nav{font-size:.9em;margin-bottom:24px}code{background:#f2f4f7;padding:1px 4px;border-radius:4px}
 @media (prefers-color-scheme:dark){body{background:#0e1626;color:#e6e9ef}td{border-color:#2c3850}tr:first-child td{background:#18233a}code{background:#18233a}a{color:#f08a5d}}</style></head><body><nav><a href="./">Swing Sword</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="privacy-en.html">Privacy Policy</a></nav><h1>Swing Sword Privacy Policy</h1>
-<p>Effective date: November 7, 2026 · Revised effective date: November 24, 2026 (ads added)</p>
+<p>Effective date: November 7, 2026 · Revised effective dates: November 24, 2026 (ads added), December 16, 2026 (global rankings added)</p>
 <p>This policy explains how the operator of "Swing Sword" (스윙 소드, the "App") handles your information. The operator processes personal information in accordance with the Personal Information Protection Act of the Republic of Korea and, for users in the EU and UK, the GDPR and UK GDPR.</p>
 <h2>1. Information we process</h2>
 <p>The App has no sign-up or login. It does not collect your name, email address, phone number, contacts, photos or GPS location. The operator does not collect location estimated from your IP address either (for information handled by the advertising service, see below and section 3).</p>
@@ -17,23 +17,31 @@ a{color:#b5381f}nav{font-size:.9em;margin-bottom:24px}code{background:#f2f4f7;pa
 <li>Advertising identifier: the Android advertising ID, or on iPhone the advertising identifier (IDFA) only if you allow it in the tracking prompt</li>
 <li>Device information and IP address, ad impression and click records, and your ad consent choice</li>
 </ul>
-<p>Your game progress (gold, sword level and so on) is stored only on your device and is never sent to the operator.</p>
+<p>To take part in the global rankings (Hall of Fame), the following is sent to our ranking server. There is no sign-up and you never type a name.</p>
+<ul>
+<li>Ranking record: the numbers that make up the name the app picks for you (e.g. "Azure Will-o'-Wisp #2381"), your device's region setting (shown as a flag), your current and best sword level, and how many times you swung and when</li>
+<li>A random device identifier for the rankings and its check value (created by the App, not an advertising identifier)</li>
+<li>Server access logs (including IP address, kept automatically by the server)</li>
+</ul>
+<p>Your auto-generated name, flag, sword and ranking values are visible to other players on the rankings screen.</p>
+<p>Your game progress (gold, sword level and so on) is stored on your device. Only the sword level and swing counts needed for the rankings are sent to the ranking server as described above.</p>
 <h2>2. Why we process it</h2>
 <ul>
 <li>To understand, through statistics, how much and how players use the App, so we can improve the game (information sent to the analytics service)</li>
 <li>To show ads in the App, count ad impressions and prevent invalid clicks (information sent to the advertising service)</li>
+<li>To run the global rankings (Weekly Slasher, Finest Sword) and filter out abnormal records (information sent to the ranking server)</li>
 </ul>
 <p>Information sent to the analytics service is not used for advertising, marketing or tracking you across other apps or websites. Personalized ads are shown only if you allow tracking in the iPhone prompt (iPhone), have not turned off ad personalization in your device settings (Android), and, in the EU, UK and similar regions, consent in the ad consent form. If you decline, you still see ads, but they are not personalized. The operator does not try to identify individual users from the information in section 1.</p>
 <h2>3. Processors and international transfer</h2>
-<p>For analytics and ads we use the processors below, and your information is transferred outside Korea in the process.</p>
+<p>For analytics, ads and the rankings we use the processors below. Analytics and ad information is transferred outside Korea in the process.</p>
 <table>
-<tr><td>Item</td><td>Analytics</td><td>Ads</td></tr>
-<tr><td>Recipient</td><td>PostHog, Inc. (analytics service)</td><td>Google LLC (Google AdMob, advertising service)</td></tr>
-<tr><td>Country</td><td>United States</td><td>United States and other countries where Google operates servers</td></tr>
-<tr><td>Information transferred</td><td>Usage records, device information, and random identifier described in section 1</td><td>Advertising identifier, device information, IP address, ad impression and click records, and ad consent choice described in section 1</td></tr>
-<tr><td>When and how</td><td>Continuously while you use the App, over encrypted connections (HTTPS)</td><td>When ads are loaded and shown, over encrypted connections (HTTPS)</td></tr>
-<tr><td>Purpose</td><td>Usage statistics for the App</td><td>Ad delivery and measurement, fraud prevention, and (with consent) personalized ads</td></tr>
-<tr><td>Retention</td><td>12 months from collection</td><td>As set out in Google's privacy policy (policies.google.com/privacy)</td></tr>
+<tr><td>Item</td><td>Analytics</td><td>Ads</td><td>Rankings</td></tr>
+<tr><td>Recipient</td><td>PostHog, Inc. (analytics service)</td><td>Google LLC (Google AdMob, advertising service)</td><td>Supabase, Inc. (ranking server)</td></tr>
+<tr><td>Country</td><td>United States</td><td>United States and other countries where Google operates servers</td><td>No transfer abroad (stored in Seoul, Republic of Korea, AWS ap-northeast-2)</td></tr>
+<tr><td>Information transferred</td><td>Usage records, device information, and random identifier described in section 1</td><td>Advertising identifier, device information, IP address, ad impression and click records, and ad consent choice described in section 1</td><td>Ranking record, random ranking device identifier, and server access logs described in section 1</td></tr>
+<tr><td>When and how</td><td>Continuously while you use the App, over encrypted connections (HTTPS)</td><td>When ads are loaded and shown, over encrypted connections (HTTPS)</td><td>While you use the App (every 30 seconds while swinging and when you open the rankings), over encrypted connections (HTTPS)</td></tr>
+<tr><td>Purpose</td><td>Usage statistics for the App</td><td>Ad delivery and measurement, fraud prevention, and (with consent) personalized ads</td><td>Running the global rankings</td></tr>
+<tr><td>Retention</td><td>12 months from collection</td><td>As set out in Google's privacy policy (policies.google.com/privacy)</td><td>Weekly records: 12 months after the week ends. Best-level record: 12 months after the last update. Access logs: Supabase's retention period</td></tr>
 </table>
 <p>How Google uses information from its advertising services is described at policies.google.com/technologies/partner-sites.</p>
 <p>We do not provide your information to any other third party.</p>
@@ -41,11 +49,12 @@ a{color:#b5381f}nav{font-size:.9em;margin-bottom:24px}code{background:#f2f4f7;pa
 <h2>4. Retention and deletion</h2>
 <ul>
 <li>Information is deleted from the analytics service when the retention period in section 3 ends. Information held by the advertising service follows Google's retention rules.</li>
+<li>Ranking records are deleted when the retention period in section 3 ends. Deleting the App does not remove them from the ranking server; email us (section 8) to have them deleted.</li>
 <li>If you ask us to delete your information, we will do so without delay.</li>
 <li>Deleting the App also deletes your game progress stored on the device.</li>
 </ul>
 <h2>5. Your rights</h2>
-<p>You may at any time ask to access, correct or delete your information, or to stop its processing, by emailing the address in section 8. We will act without delay and tell you the result. Because the information is stored only under a random identifier, we may ask for your device model and roughly when you used the App so we can find your records.</p>
+<p>You may at any time ask to access, correct or delete your information, or to stop its processing, by emailing the address in section 8. We will act without delay and tell you the result. Because the information is stored only under a random identifier, we may ask for your device model and roughly when you used the App, and the auto-generated name shown in the rankings, so we can find your records.</p>
 <h2>6. Security</h2>
 <ul>
 <li>Encryption in transit (HTTPS)</li>
@@ -61,8 +70,8 @@ a{color:#b5381f}nav{font-size:.9em;margin-bottom:24px}code{background:#f2f4f7;pa
 </ul>
 <h2>9. Users in the European Union and the United Kingdom (GDPR and UK GDPR)</h2>
 <ul>
-<li>Legal basis: for analytics, the operator's legitimate interest in improving the service (Article 6(1)(f) GDPR). For ads, your consent collected through Google's consent form (UMP) when you first open the App (Article 6(1)(a)); if you do not consent, only non-personalized ads are shown. You can change your choice at any time by deleting and reinstalling the App.</li>
-<li>International transfer: information is transferred to the United States (PostHog, Inc. and Google LLC) under the safeguards each company provides, such as the European Commission's Standard Contractual Clauses (SCCs).</li>
+<li>Legal basis: for ranking records, performance of the service you use (Article 6(1)(b) GDPR). For analytics, the operator's legitimate interest in improving the service (Article 6(1)(f) GDPR). For ads, your consent collected through Google's consent form (UMP) when you first open the App (Article 6(1)(a)); if you do not consent, only non-personalized ads are shown. You can change your choice at any time by deleting and reinstalling the App.</li>
+<li>International transfer: usage statistics and ad information are transferred to the United States (PostHog, Inc. and Google LLC), and ranking records go to servers in Seoul, Republic of Korea (Supabase, Inc.), under the safeguards each company provides, such as the European Commission's Standard Contractual Clauses (SCCs).</li>
 <li>Your rights: you may request access, correction, deletion, restriction of processing, objection to processing and data portability, and you may lodge a complaint with the supervisory authority in your country. Send requests to the email in section 8.</li>
 <li>The operator does not carry out automated decision-making or profiling. If you consent, Google may use an ad profile to personalize ads.</li>
 </ul>
